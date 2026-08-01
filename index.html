@@ -1,0 +1,520 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Dipak Raj Joshi | Personal Website</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+    background:#f5f7fa;
+    color:#333;
+    line-height:1.8;
+}
+
+header{
+    background:linear-gradient(135deg,#1b5e20,#43a047);
+    color:white;
+    padding:60px 20px;
+}
+
+.container{
+    width:90%;
+    max-width:1100px;
+    margin:auto;
+}
+
+.hero{
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    flex-wrap:wrap;
+    gap:40px;
+}
+
+.profile-img{
+    width:260px;
+    height:260px;
+    border-radius:50%;
+    overflow:hidden;
+    border:6px solid rgba(255,255,255,.4);
+    box-shadow:0 15px 35px rgba(0,0,0,.25);
+}
+
+.profile-img img{
+    width:100%;
+    height:100%;
+    object-fit:cover;
+}
+
+.hero-text{
+    flex:1;
+    min-width:300px;
+}
+
+.hero-text h1{
+    font-size:45px;
+}
+
+.hero-text h3{
+    font-weight:400;
+    margin:10px 0 20px;
+}
+
+.hero-text p{
+    max-width:650px;
+}
+
+.btn{
+    display:inline-block;
+    margin-top:25px;
+    padding:13px 30px;
+    background:white;
+    color:#2e7d32;
+    border-radius:50px;
+    text-decoration:none;
+    font-weight:600;
+    transition:.3s;
+}
+
+.btn:hover{
+    transform:translateY(-3px);
+}
+
+nav{
+    background:#fff;
+    position:sticky;
+    top:0;
+    z-index:999;
+    box-shadow:0 3px 15px rgba(0,0,0,.08);
+}
+
+nav ul{
+    display:flex;
+    justify-content:center;
+    list-style:none;
+    flex-wrap:wrap;
+}
+
+nav li{
+    margin:15px;
+}
+
+nav a{
+    text-decoration:none;
+    color:#222;
+    font-weight:500;
+}
+
+section{
+    padding:70px 0;
+}
+
+.section-title{
+    text-align:center;
+    font-size:35px;
+    margin-bottom:40px;
+    color:#2e7d32;
+}
+
+.card{
+    background:white;
+    padding:35px;
+    border-radius:15px;
+    box-shadow:0 10px 30px rgba(0,0,0,.08);
+}
+
+.about p{
+    margin-bottom:20px;
+    text-align:justify;
+}
+
+.info-grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:20px;
+    margin-top:30px;
+}
+
+.info-box{
+    background:#f8f8f8;
+    padding:20px;
+    border-left:5px solid #2e7d32;
+    border-radius:10px;
+}
+
+.skills{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+    gap:20px;
+}
+
+.skill{
+    background:white;
+    text-align:center;
+    padding:30px;
+    border-radius:15px;
+    box-shadow:0 8px 25px rgba(0,0,0,.08);
+    transition:.3s;
+}
+
+.skill:hover{
+    transform:translateY(-8px);
+}
+
+.values{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+    gap:20px;
+}
+
+.value{
+    background:white;
+    padding:25px;
+    border-radius:15px;
+    box-shadow:0 8px 20px rgba(0,0,0,.08);
+}
+
+.value h3{
+    color:#2e7d32;
+    margin-bottom:10px;
+}
+
+footer{
+    background:#1b5e20;
+    color:white;
+    text-align:center;
+    padding:30px;
+}
+
+.contact{
+    text-align:center;
+}
+
+.contact h2{
+    margin-bottom:20px;
+}
+
+.contact a{
+    color:#2e7d32;
+    text-decoration:none;
+    font-weight:600;
+}
+
+#topBtn{
+    position:fixed;
+    right:20px;
+    bottom:20px;
+    width:50px;
+    height:50px;
+    border:none;
+    border-radius:50%;
+    background:#2e7d32;
+    color:white;
+    font-size:20px;
+    cursor:pointer;
+    display:none;
+    box-shadow:0 10px 20px rgba(0,0,0,.2);
+}
+
+@media(max-width:850px){
+
+.hero{
+flex-direction:column;
+text-align:center;
+}
+
+.hero-text h1{
+font-size:35px;
+}
+
+}
+
+</style>
+
+</head>
+<body>
+
+<header>
+
+<div class="container hero">
+
+<div class="profile-img">
+<img src="image.jpg" alt="Dipak Raj Joshi">
+</div>
+
+<div class="hero-text">
+
+<h1>Dipak Raj Joshi</h1>
+
+<h3>Crop Development Officer<br>
+Ministry of Agriculture, Forest and Environment<br>Government of Nepal</h3>
+
+<p>
+Dedicated to advancing sustainable agriculture through research,
+innovation, and evidence-based agricultural development.
+</p>
+
+<a href="#about" class="btn">Learn More</a>
+
+</div>
+
+</div>
+
+</header>
+
+<nav>
+
+<ul>
+
+<li><a href="#about">About</a></li>
+<li><a href="#skills">Expertise</a></li>
+<li><a href="#values">Core Values</a></li>
+<li><a href="#contact">Contact</a></li>
+
+</ul>
+
+</nav>
+
+<section id="about">
+
+<div class="container">
+
+<h2 class="section-title">About Me</h2>
+
+<div class="card about">
+
+<p>
+Hello! I'm <strong>Dipak Raj Joshi</strong>, a Crop Development Officer under the Ministry of Agriculture, Forest and Environment, Government of Nepal. I hold a Master's degree in Agricultural Economics from the Institute of Agriculture and Animal Science (IAAS), Tribhuvan University, and a Bachelor's degree in Agriculture from the Agriculture and Forestry University (AFU).
+</p>
+
+<p>
+My academic and professional interests encompass agricultural economics, crop development, seed systems, farm management, agricultural policy, production economics, impact assessment, and technology-driven agricultural transformation.
+</p>
+
+<p>
+Throughout my professional career, I have been actively involved in implementing agricultural development programs, promoting improved crop production technologies, strengthening seed systems, supporting farmer capacity building, and contributing to evidence-based planning and policy implementation. My work bridges scientific research with practical field applications to improve agricultural productivity, food security, and rural livelihoods.
+</p>
+
+<p>
+I have experience in agricultural research and data analysis using Stata, SPSS, Jamovi, QGIS, Microsoft Excel, and Python. My expertise includes econometric analysis, GIS-based spatial analysis, project planning, technical report writing, and agricultural policy research.
+</p>
+
+<p>
+I strongly believe that the future of agriculture lies in innovation, digital transformation, and sustainable resource management. My interests include Agriculture 5.0, precision agriculture, geospatial technologies, artificial intelligence, and data-driven decision-making.
+</p>
+
+<div class="info-grid">
+
+<div class="info-box">
+<b>Name</b><br>
+Dipak Raj Joshi
+</div>
+
+<div class="info-box">
+<b>Position</b><br>
+Crop Development Officer
+</div>
+
+<div class="info-box">
+<b>Address</b><br>
+Godawari Municipality,<br>Kailali, Nepal
+</div>
+
+<div class="info-box">
+<b>Education</b><br>
+M.Sc. Agricultural Economics (IAAS, TU)
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<section id="skills">
+
+<div class="container">
+
+<h2 class="section-title">Professional Expertise</h2>
+
+<div class="skills">
+
+<div class="skill">
+🌾
+<h3>Crop Development</h3>
+<p>Sustainable crop production and technology dissemination.</p>
+</div>
+
+<div class="skill">
+📊
+<h3>Agricultural Economics</h3>
+<p>Production economics, policy analysis and farm management.</p>
+</div>
+
+<div class="skill">
+🛰️
+<h3>GIS & Spatial Analysis</h3>
+<p>QGIS, mapping, remote sensing and geospatial analysis.</p>
+</div>
+
+<div class="skill">
+📈
+<h3>Data Analysis</h3>
+<p>Stata, SPSS, Jamovi, Excel and Python.</p>
+</div>
+
+<div class="skill">
+🌱
+<h3>Seed Systems</h3>
+<p>Seed production, quality improvement and technology transfer.</p>
+</div>
+
+<div class="skill">
+🤖
+<h3>Agriculture 5.0</h3>
+<p>AI, precision agriculture and digital farming technologies.</p>
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<section id="values">
+
+<div class="container">
+
+<h2 class="section-title">Core Values</h2>
+
+<div class="values">
+
+<div class="value">
+<h3>Integrity</h3>
+<p>Honesty, transparency, accountability and ethical conduct.</p>
+</div>
+
+<div class="value">
+<h3>Service to Farmers</h3>
+<p>Developing practical and science-based agricultural solutions.</p>
+</div>
+
+<div class="value">
+<h3>Excellence</h3>
+<p>Delivering quality work with continuous improvement.</p>
+</div>
+
+<div class="value">
+<h3>Innovation</h3>
+<p>Using modern technologies to transform agriculture.</p>
+</div>
+
+<div class="value">
+<h3>Evidence-Based Decisions</h3>
+<p>Supporting agricultural development through scientific research.</p>
+</div>
+
+<div class="value">
+<h3>Sustainability</h3>
+<p>Promoting environmentally responsible agricultural practices.</p>
+</div>
+
+<div class="value">
+<h3>Collaboration</h3>
+<p>Working with farmers, researchers and institutions.</p>
+</div>
+
+<div class="value">
+<h3>Knowledge Sharing</h3>
+<p>Sharing research and technical knowledge for agricultural development.</p>
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<section id="contact">
+
+<div class="container">
+
+<div class="card contact">
+
+<h2>Contact</h2>
+
+<p><strong>Email</strong></p>
+
+<p>
+<a href="mailto:ddrajjo1@gmail.com">
+ddrajjo1@gmail.com
+</a>
+</p>
+
+<br>
+
+<p>📍 Godawari Municipality, Kailali, Nepal</p>
+
+</div>
+
+</div>
+
+</section>
+
+<footer>
+
+<p>
+© <span id="year"></span> Dipak Raj Joshi | All Rights Reserved
+</p>
+
+</footer>
+
+<button id="topBtn">↑</button>
+
+<script>
+
+document.getElementById("year").innerHTML=new Date().getFullYear();
+
+let btn=document.getElementById("topBtn");
+
+window.onscroll=function(){
+
+if(document.documentElement.scrollTop>300){
+btn.style.display="block";
+}
+else{
+btn.style.display="none";
+}
+
+};
+
+btn.onclick=function(){
+
+window.scrollTo({
+top:0,
+behavior:"smooth"
+});
+
+};
+
+</script>
+
+</body>
+</html>
